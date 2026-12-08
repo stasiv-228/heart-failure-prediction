@@ -32,7 +32,8 @@
 │   └── 04_data_storytelling.ipynb           # етап 4: історія для нетехнічної аудиторії
 ├── reports/
 │   ├── figures/                             # усі графіки (PNG)
-│   ├── presentation/                        # слайди (PPTX і PDF), текст доповіді — у нотатках до слайдів
+│   │   └── en/                              # графіки англійською для слайдів
+│   ├── presentation/                        # слайди українською та англійською (PPTX і PDF), текст доповіді — у нотатках
 │   ├── model_results.csv                    # метрики моделей
 │   ├── feature_importance.csv               # важливість ознак
 │   ├── thresholds.csv                       # якість за різних порогів рішення
@@ -87,7 +88,10 @@
 
 ### 4. Сторітелінг
 
-Підсумки простою мовою, рекомендації та обмеження — у ноутбуці `04_data_storytelling.ipynb` і в презентації на 10 слайдів: [`reports/presentation/heart_disease_presentation.pdf`](reports/presentation/heart_disease_presentation.pdf).
+Підсумки простою мовою, рекомендації та обмеження — у ноутбуці `04_data_storytelling.ipynb` і в презентації на 10 слайдів:
+
+- українською: [`heart_disease_presentation.pdf`](reports/presentation/heart_disease_presentation.pdf)
+- англійською: [`heart_disease_presentation_en.pdf`](reports/presentation/heart_disease_presentation_en.pdf)
 
 ## Рекомендації
 
